@@ -1,30 +1,30 @@
 class BeltWebdriver < Formula
   desc "Browser automation CLI with persistent sessions and screenshots"
   homepage "https://alanrsoares.github.io/belt/"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/webdriver-v#{version}/belt-webdriver-macos-arm64.tar.gz"
-      sha256 "2cc4dff2636612e653b66653881dbc022cfa07c635e8042476972f571c2efe14"
+      sha256 "1b6475322f9aeba7241135cf02bce346d0653b893a4f8626003f4086fcabf782"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/webdriver-v#{version}/belt-webdriver-macos-x64.tar.gz"
-      sha256 "c40dd8e025466c1e173d35b1bf9725cd78a110429a7461560b3d60b61077bb4f"
+      sha256 "5f2918d8634502d3737dec0f6742a40123ab22968a4d6023a226d4dba3ffe5ef"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/webdriver-v#{version}/belt-webdriver-linux-arm64.tar.gz"
-      sha256 "cc62d93f50c3849e374363f3452cee4f45ca51cdc262cb0469b6cf197820dcf6"
+      sha256 "3bf850727196ffd2860159446a4e38ef34f84389c6b7bf6ae6ea7a49d6296f2b"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/webdriver-v#{version}/belt-webdriver-linux-x64.tar.gz"
-      sha256 "ddb1fe8d734633acc802b1f91182120722accb977038d7cd8532fb2a590a9e11"
+      sha256 "a27a1f16932320deeec660e4f9379257cf8bcbb750c197d06fb74ecc43123b75"
     end
   end
 
