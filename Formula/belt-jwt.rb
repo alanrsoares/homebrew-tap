@@ -1,30 +1,30 @@
 class BeltJwt < Formula
   desc "JWT decoder, claim extractor, and timestamp humanizer"
   homepage "https://alanrsoares.github.io/belt/"
-  version "0.6.1"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/jwt-v#{version}/belt-jwt-macos-arm64.tar.gz"
-      sha256 "5dd993b4dc3f6d12b5c7286b82d0b0a99c48613385bf64cbd5baafb0d8988fef"
+      sha256 "cdfafb39717cc990ac0b0cc6e1ba71c7ec2c85cff5c2e7e77979e7e9a4a2ebd1"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/jwt-v#{version}/belt-jwt-macos-x64.tar.gz"
-      sha256 "bb2e0afdf68845e18310def401b901c5d4d65d2be0badbe1b0903bb85c2520f8"
+      sha256 "b15cf502240da2e189ccaf44935c282770ad778836b7b586a97f442c7f7ef7d4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/jwt-v#{version}/belt-jwt-linux-arm64.tar.gz"
-      sha256 "51435df41d5227d3df669d154135ccc37b664ec346663a8fae6c0001eeec9e50"
+      sha256 "6c0757b211f848bdad3ec089e7145c62bcc6e51254dbaade0c27432919bc74b9"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/jwt-v#{version}/belt-jwt-linux-x64.tar.gz"
-      sha256 "4457d55593787fc5f4a0382c1a20bcb8a76f089ae2daa48715a6b3824cd204c3"
+      sha256 "99236780f5a70efeb6be1ad336bd5b9f0a09fab709a40872d543e54732f66c39"
     end
   end
 
