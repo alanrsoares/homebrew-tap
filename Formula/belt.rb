@@ -1,7 +1,7 @@
 class Belt < Formula
   desc "Fast, zero-dependency Rust developer toolbelt and MCP server"
   homepage "https://alanrsoares.github.io/belt/"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   depends_on "alanrsoares/tap/belt-fanout"
@@ -13,24 +13,24 @@ class Belt < Formula
   on_macos do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/belt-v#{version}/belt-macos-arm64.tar.gz"
-      sha256 "cc0dd58e4e3e8ecf38c13589aba8089afa2d84f20eb5181dad3b54ca4b329d5d"
+      sha256 "dc562b344cbbb1b1abe985878800383baec44fab148c4020119d19defb6b1f0c"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/belt-v#{version}/belt-macos-x64.tar.gz"
-      sha256 "a2f0b600be30bcac4ba895d1f3f850b854bd2b9d7b7384a04ded9243873e0a12"
+      sha256 "b2931b4fd819093fd025fe5cd788608af5b3eaed1dd83f5644447447037440a6"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/belt-v#{version}/belt-linux-arm64.tar.gz"
-      sha256 "e2e3ebd93ec5efd3a8ad59b8c0cbf2c13bad919c0c94a29f2040c2172e4b9255"
+      sha256 "55a15a0e0d1a4a94cb7aacb7ece70b69635057bd1d3d2bca37e1e7d319ba63b0"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/belt-v#{version}/belt-linux-x64.tar.gz"
-      sha256 "81bfd8276e96236a23fa35c7462f3c37fbec99a682a5710ed36cce237b07883c"
+      sha256 "298cbf63d85a3d6b59961a22adab78cfd4ccb1ea8b257098d383ba11e2a9e279"
     end
   end
 
