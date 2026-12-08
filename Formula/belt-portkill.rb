@@ -1,30 +1,30 @@
 class BeltPortkill < Formula
   desc "Sub-millisecond port inspector and process killer"
   homepage "https://alanrsoares.github.io/belt/"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/portkill-v#{version}/belt-portkill-macos-arm64.tar.gz"
-      sha256 "3dc821fb17903b3782168dc9cf918799c59540edf7d9c4a980d01e0061f2fc1f"
+      sha256 "167ea6db092a37201c8141259dd580c724dd56cd959e956cb4c95f4bfb49f76a"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/portkill-v#{version}/belt-portkill-macos-x64.tar.gz"
-      sha256 "baba7fa429e459a8e7f3bbd1054596a5aaf77afd3c39722e26b97ac91de7a835"
+      sha256 "4cecb393e594dfa5f7869cf3698d32f0a444f4fc2892d5f3afaa690b5d80bc22"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/portkill-v#{version}/belt-portkill-linux-arm64.tar.gz"
-      sha256 "a2461bc96b827a928e64d07e5a17f50031dbe012ebe8782553d2f4c01d061baf"
+      sha256 "017c7aa0df2a90aa5088718b15771f802b13f4d264312dddb42a88e408e47374"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/portkill-v#{version}/belt-portkill-linux-x64.tar.gz"
-      sha256 "c48b97bfc560f51a68c55d0c98310c17e7b7964a3e7c5abb47754162852da83c"
+      sha256 "13ab90433948a93ea2195fa236eb35819b1c270c65d72fc2d56d6e14c73c375f"
     end
   end
 
