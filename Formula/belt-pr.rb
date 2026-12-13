@@ -1,30 +1,30 @@
 class BeltPr < Formula
   desc "Terminal GitHub pull request overview and media uploader"
   homepage "https://alanrsoares.github.io/belt/"
-  version "0.3.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/pr-v#{version}/belt-pr-macos-arm64.tar.gz"
-      sha256 "6bfd81ff66ae2b392b48d074a79adf8abd343da719f4b29cadc897340f0b150f"
+      sha256 "a6932ddbd114355d499b780b4d37cb85d4bab4f2368dcf2cbef578dfdc8257aa"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/pr-v#{version}/belt-pr-macos-x64.tar.gz"
-      sha256 "6f7a7358388a67d77e9f14dddc013b784b162dd9135bce9e056413314a49af26"
+      sha256 "c7a1b93eae2e3c2ed63d323d9927a3508a3c5ba14ffa6428144b701cb3d85e9d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/pr-v#{version}/belt-pr-linux-arm64.tar.gz"
-      sha256 "14570e8cdc4732a601afee39b964b84a961d41fb9e5ac2ff7eabbad140edacc5"
+      sha256 "89ab4cb8010297bc709a37865e59e11cf16e61825fb398499c2d93c11613b313"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/pr-v#{version}/belt-pr-linux-x64.tar.gz"
-      sha256 "ccb93db2688bdb374d2bd9d16316c244a6301d303ee16065d2d1185929b44594"
+      sha256 "bacf9e365f0e8dd2fb6c34c1cd96e3e29fbfc20a18759d6ccc0821bb9b303214"
     end
   end
 
