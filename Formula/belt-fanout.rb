@@ -1,30 +1,30 @@
 class BeltFanout < Formula
   desc "Concurrent task and quality-gate runner with DAG and git diff filter"
   homepage "https://alanrsoares.github.io/belt/"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/fanout-v#{version}/belt-fanout-macos-arm64.tar.gz"
-      sha256 "54bd8af5059012c3b2ce97ae92f6ed773afb1314635bfc662da6add6fa27bc15"
+      sha256 "e653669e8cb86b60adfd37aea47cbe9e85b0deb4fff77913042c9070d99aa0f4"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/fanout-v#{version}/belt-fanout-macos-x64.tar.gz"
-      sha256 "5df37e229195591e9f93904322e6d7ce20e1cd1fedcc8ab2aa96da862cc591f7"
+      sha256 "7fcc675aa528a00f5c3c3f6690451851552895532a63361d087ecac09d7a07db"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/alanrsoares/belt/releases/download/fanout-v#{version}/belt-fanout-linux-arm64.tar.gz"
-      sha256 "56629bb17a1f4d7afddd9f0ebaa8759d2444f028283a8923637e28dc2a035254"
+      sha256 "bde944679022c796baf6a7900c8a265db851ad5c8b679d7c4f6d624d79b42017"
     end
 
     on_intel do
       url "https://github.com/alanrsoares/belt/releases/download/fanout-v#{version}/belt-fanout-linux-x64.tar.gz"
-      sha256 "50a64335e7647ad22db7dc6c2cd8e9827b5fa750f208d26f13fb7e1eb95350f5"
+      sha256 "7bedee33a82e925ef8b4c5952214dea58b2e4eaf73f495a93e3cd64a7ae2d190"
     end
   end
 
